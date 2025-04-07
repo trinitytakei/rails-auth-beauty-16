@@ -1,3 +1,5 @@
+<div class="flex flex-col items-center justify-center h-full">
+  <h1 class="bg-white mt-10 py-px px-2 -mx-2 uppercase font-bold text-2xl">Sign in</h1>
 <div class="mx-auto md:w-2/3 w-full">
   <% if alert = flash[:alert] %>
     <p class="py-2 px-3 bg-red-50 mb-5 text-red-500 font-medium rounded-lg inline-block" id="alert"><%= alert %></p>
@@ -28,4 +30,8 @@
       </div>
     </div>
   <% end %>
+</div>
+  <div class="mt-6 text-sm text-gray-600 flex items-center gap-2">
+    <%= link_to "Forgot your password?", new_password_path %>
+  </div>
 </div>
